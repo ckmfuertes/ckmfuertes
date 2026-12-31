@@ -1,36 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 196" width="840" height="196" fill="none" role="img" aria-label="Cherwen Kirk Fuertes - AI Automation Engineer and Full-Stack Developer">
-<defs>
-  <pattern id="dotsAlight" width="32" height="32" patternUnits="userSpaceOnUse">
-    <circle cx="2" cy="2" r="0.9" fill="#c9c3d1"/>
-  </pattern>
-  <clipPath id="dotsClipAlight">
-    <rect x="540" y="1" width="299" height="149"/>
-  </clipPath>
-</defs>
-<rect x="0.75" y="0.75" width="838.5" height="194.5" rx="12" fill="#fdfcfe" stroke="#e6e1e9" stroke-width="1"/>
-<rect x="1" y="1" width="838" height="194" rx="12" fill="url(#dotsAlight)" opacity="0.55" clip-path="url(#dotsClipAlight)"/>
-<g opacity="0.75">
-  <path d="M620 58 L690 38 L765 72 L795 126" stroke="#0248d4" stroke-width="1.2" stroke-dasharray="3 3" opacity="0.5"/>
-  <path d="M645 126 L690 38 M645 126 L732 118 L795 126" stroke="#8b5cf6" stroke-width="1.2" opacity="0.45"/>
-  <rect x="606" y="46" width="28" height="24" rx="6" fill="#ffffff" stroke="#c7d7fb" stroke-width="1.2"/>
-  <circle cx="620" cy="58" r="4" fill="#0248d4"/>
-  <rect x="676" y="26" width="28" height="24" rx="6" fill="#ffffff" stroke="#d6c8fc" stroke-width="1.2"/>
-  <circle cx="690" cy="38" r="4" fill="#8b5cf6"/>
-  <rect x="751" y="60" width="28" height="24" rx="6" fill="#ffffff" stroke="#c7d7fb" stroke-width="1.2"/>
-  <path d="M765 66l1.8 4.2 4.2 1.8-4.2 1.8-1.8 4.2-1.8-4.2-4.2-1.8 4.2-1.8z" fill="#0248d4"/>
-  <rect x="631" y="114" width="28" height="24" rx="6" fill="#ffffff" stroke="#e6e1e9" stroke-width="1.2"/>
-  <path d="M640 126h10M645 121v10" stroke="#635d69" stroke-width="1.4" stroke-linecap="round"/>
-  <rect x="718" y="106" width="28" height="24" rx="6" fill="#ffffff" stroke="#d6c8fc" stroke-width="1.2"/>
-  <path d="M726 118l4 4 8-8" stroke="#8b5cf6" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-  <circle cx="795" cy="126" r="6" fill="#059669" opacity="0.9"/>
-  <circle cx="795" cy="126" r="11" stroke="#059669" stroke-width="1" opacity="0.35"/>
-</g>
-<rect x="28" y="28" width="4" height="106" rx="2" fill="#0248d4"/>
-<text x="46" y="42" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="1.8" fill="#0248d4">FIND THE PAIN. WRITE THE CODE.</text>
-<text x="44" y="88" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="38" font-weight="800" letter-spacing="-1.2" fill="#0a050d">Cherwen Kirk Fuertes</text>
-<text x="46" y="118" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="13.5" fill="#342e3b">AI Automation Engineer <tspan fill="#8b5cf6">/</tspan> Full-Stack Developer</text>
-<line x1="28" y1="150" x2="812" y2="150" stroke="#eeebf2" stroke-width="1"/>
-<circle cx="34" cy="172" r="3.5" fill="#059669"/>
-<text x="46" y="176" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="500" fill="#635d69">AVAILABLE FOR PROJECTS</text>
-<text x="242" y="176" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#635d69">STACK: <tspan fill="#0a050d" font-weight="600">44 TOOLS / 5 LAYERS</tspan></text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 156" width="840" height="156" fill="none" role="img" aria-label="Cherwen Kirk Fuertes - AI Automation Engineer and Full-Stack Developer">
+  <defs>
+    <pattern id="dotsAlight" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.9" fill="#c9c3d1"/>
+    </pattern>
+    <clipPath id="dotsClipAlight">
+      <rect x="540" y="1" width="299" height="154"/>
+    </clipPath>
+  </defs>
+  <rect x="0.75" y="0.75" width="838.5" height="154.5" rx="12" fill="#fdfcfe" stroke="#e6e1e9" stroke-width="1"/>
+  <rect x="1" y="1" width="838" height="154" rx="12" fill="url(#dotsAlight)" opacity="0.55" clip-path="url(#dotsClipAlight)"/>
+  <g transform="translate(0, -4)" opacity="0.75">
+    <path d="M620 58 L690 38 L765 72 L795 126" stroke="#0248d4" stroke-width="1.2" stroke-dasharray="3 3" opacity="0.5"/>
+    <path d="M645 126 L690 38 M645 126 L732 118 L795 126" stroke="#8b5cf6" stroke-width="1.2" opacity="0.45"/>
+    <rect x="606" y="46" width="28" height="24" rx="6" fill="#ffffff" stroke="#c7d7fb" stroke-width="1.2"/>
+    <circle cx="620" cy="58" r="4" fill="#0248d4"/>
+    <rect x="676" y="26" width="28" height="24" rx="6" fill="#ffffff" stroke="#d6c8fc" stroke-width="1.2"/>
+    <circle cx="690" cy="38" r="4" fill="#8b5cf6"/>
+    <rect x="751" y="60" width="28" height="24" rx="6" fill="#ffffff" stroke="#c7d7fb" stroke-width="1.2"/>
+    <path d="M765 66l1.8 4.2 4.2 1.8-4.2 1.8-1.8 4.2-1.8-4.2-4.2-1.8 4.2-1.8z" fill="#0248d4"/>
+    <rect x="631" y="114" width="28" height="24" rx="6" fill="#ffffff" stroke="#e6e1e9" stroke-width="1.2"/>
+    <path d="M640 126h10M645 121v10" stroke="#635d69" stroke-width="1.4" stroke-linecap="round"/>
+    <rect x="718" y="106" width="28" height="24" rx="6" fill="#ffffff" stroke="#d6c8fc" stroke-width="1.2"/>
+    <path d="M726 118l4 4 8-8" stroke="#8b5cf6" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="795" cy="126" r="6" fill="#059669" opacity="0.9"/>
+    <circle cx="795" cy="126" r="11" stroke="#059669" stroke-width="1" opacity="0.35"/>
+  </g>
+  <rect x="28" y="30" width="4" height="96" rx="2" fill="#0248d4"/>
+  <text x="46" y="45" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="1.8" fill="#0248d4">FIND THE PAIN. WRITE THE CODE.</text>
+  <text x="44" y="90" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="38" font-weight="800" letter-spacing="-1.2" fill="#0a050d">Cherwen Kirk Fuertes</text>
+  <text x="46" y="121" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="13.5" fill="#342e3b">AI Automation Engineer <tspan fill="#8b5cf6">/</tspan> Full-Stack Developer</text>
 </svg>
